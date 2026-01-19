@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certo – Mobile Privacy</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primaryBlue: "#3A35FF",
+              primaryYellow: "#FFC933",
+              lightBg: "#F6F8FC",
+              darkBlue: "#1C1B4F",
+            },
+            fontFamily: {
+              inter: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="font-inter text-gray-900">
+    <!-- ================= NAVBAR ================= -->
+    <header class="bg-white">
+      <div
+        class="max-w-[1200px] mx-auto h-[80px] flex items-center justify-between px-4"
+      >
+        <img src="images/logo.png" class="h-6" />
+
+        <nav class="hidden md:flex gap-8 text-sm font-medium">
+          <a href="#">iPhone</a>
+          <a href="#">Android</a>
+          <a href="#">Help</a>
+          <a href="#">Company</a>
+        </nav>
+
+        <button
+          class="bg-primaryBlue text-white px-5 py-2 rounded-full text-sm font-semibold"
+        >
+          Login
+        </button>
+      </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="bg-lightBg overflow-hidden">
+      <div
+        class="max-w-[1200px] mx-auto px-4 py-20 grid md:grid-cols-2 gap-16 items-center relative"
+      >
+        <!-- LEFT CONTENT -->
+        <div class="z-10">
+          <h1 class="text-[44px] leading-tight font-bold text-darkBlue">
+            Your mobile privacy<br />is our mission
+          </h1>
+
+          <p class="mt-6 text-gray-600 max-w-md">
+            Think your phone has been hacked? Our trusted apps make it easy to
+            scan, detect and remove threats from your iPhone and Android
+            devices.
+          </p>
+
+          <div class="mt-8 flex gap-4">
+            <button
+              class="bg-primaryYellow px-6 py-3 rounded-full font-semibold"
+            >
+              Get Certo for iPhone
+            </button>
+            <button class="border px-6 py-3 rounded-full font-semibold">
+              Get Certo for Android
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT IMAGE AREA -->
+        <div class="relative h-[520px] flex items-center justify-center">
+          <!-- Yellow Background Shape -->
+
+          <img
+            src="images/phoneback.png"
+            class="absolute right-[-120px] top-[-80px] w-[900px] h-[700px] bg-primaryYellow rounded-[70px]"
+          />
+
+          <!-- Phone Image -->
+          <img
+            src="images/phone.png"
+            class="relative w-[280px] z-5"
+            alt="Phone"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section class="bg-primaryYellow py-20">
+      <div class="max-w-[1200px] mx-auto px-4 text-center">
+        <h2 class="text-2xl font-bold mb-10">
+          Loved by thousands of iPhone and Android users alike
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-xl text-left">
+            ⭐⭐⭐⭐⭐
+            <p class="mt-4 text-sm">Does exactly what it says. Great app.</p>
+            <p class="mt-2 font-semibold text-sm">— User Review</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl text-left">
+            ⭐⭐⭐⭐⭐
+            <p class="mt-4 text-sm">Easy to use and very effective.</p>
+            <p class="mt-2 font-semibold text-sm">— User Review</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl text-left">
+            ⭐⭐⭐⭐⭐
+            <p class="mt-4 text-sm">Peace of mind for my phone.</p>
+            <p class="mt-2 font-semibold text-sm">— User Review</p>
+          </div>
+        </div>
+
+        <div class="flex justify-center gap-8 mt-12">
+          <img src="images/cnbc.png" class="h-9" />
+          <img src="images/newyork.png" class="h-9" />
+          <img src="images/financial.png" class="h-9" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section class="py-24">
+      <div
+        class="max-w-[1200px] mx-auto px-4 grid md:grid-cols-2 gap-16 items-center"
+      >
+        <div>
+          <h2 class="text-3xl font-bold text-darkBlue">
+            At Certo, mobile security is not an afterthought
+          </h2>
+          <p class="mt-6 text-gray-600">
+            With years of experience in mobile security and spyware detection,
+            Certo helps safeguard devices and data.
+          </p>
+
+          <div class="mt-8 flex gap-4">
+            <button
+              class="bg-primaryYellow px-6 py-3 rounded-full font-semibold"
+            >
+              Get Certo for iPhone
+            </button>
+            <button class="border px-6 py-3 rounded-full font-semibold">
+              Get Certo for Android
+            </button>
+          </div>
+        </div>
+
+        <img src="images/feature.png" class="rounded-xl" />
+      </div>
+    </section>
+
+    <!-- ================= FEATURE GRID ================= -->
+    <section class="bg-lightBg py-24">
+      <div class="max-w-[1200px] mx-auto px-4">
+        <div class="bg-white rounded-2xl p-12 grid md:grid-cols-3 gap-8">
+          <div>
+            <img src="images/spy.png" class="mb-4" />
+            <h3 class="font-bold">Spyware detection</h3>
+            <p class="text-sm text-gray-600 mt-2">Detect hidden spyware.</p>
+          </div>
+
+          <div>
+            <img src="images/os.png" class="mb-4" />
+            <h3 class="font-bold">OS integrity check</h3>
+            <p class="text-sm text-gray-600 mt-2">Check system safety.</p>
+          </div>
+
+          <div>
+            <img src="images/threat.png" class="mb-4" />
+            <h3 class="font-bold">Threat removal</h3>
+            <p class="text-sm text-gray-600 mt-2">Remove malicious threats.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="bg-primaryBlue py-20 text-center text-white">
+      <h2 class="text-3xl font-bold">Is someone spying on your phone?</h2>
+      <p class="mt-4">Find out with Certo</p>
+
+      <div class="mt-8 flex justify-center gap-4">
+        <button
+          class="bg-primaryYellow text-black px-6 py-3 rounded-full font-semibold"
+        >
+          Get Certo for iPhone
+        </button>
+        <button
+          class="border border-white px-6 py-3 rounded-full font-semibold"
+        >
+          Get Certo for Android
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= BLOG ================= -->
+    <section class="py-24">
+      <div class="max-w-[1200px] mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12">Latest insights</h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white rounded-xl shadow p-4">
+            <img src="images/signing.png" class="rounded-lg mb-4" />
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">Expert</span>
+            <h3 class="font-semibold mt-3">Signs your ex is spying on you</h3>
+          </div>
+
+          <div class="bg-white rounded-xl shadow p-4">
+            <img src="images/hacker.png" class="rounded-lg mb-4" />
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">Guide</span>
+            <h3 class="font-semibold mt-3">Remove a hacker from your phone</h3>
+          </div>
+
+          <div class="bg-white rounded-xl shadow p-4">
+            <img src="images/isyourcall.png" class="rounded-lg mb-4" />
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">Expert</span>
+            <h3 class="font-semibold mt-3">
+              Is your phone under surveillance?
+            </h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-[#0B0A3D] text-white py-16">
+      <div class="max-w-[1200px] mx-auto px-4 grid md:grid-cols-3 gap-12">
+        <div>
+          <img src="images/Certo.png" class="h-6 mb-4" />
+          <p class="text-sm text-gray-400">Scan. Detect. Remove.</p>
+        </div>
+
+        <div>
+          <ul class="space-y-2 text-sm">
+            <li>iPhone</li>
+            <li>Android</li>
+            <li>Help</li>
+            <li>About</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-semibold mb-3">Newsletter</h4>
+          <input
+            type="email"
+            placeholder="Email address"
+            class="w-full px-4 py-2 rounded text-black"
+          />
+          <button class="mt-3 bg-primaryYellow px-4 py-2 rounded font-semibold">
+            Submit
+          </button>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
